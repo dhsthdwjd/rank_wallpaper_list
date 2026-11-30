@@ -31,5 +31,33 @@
 { "id": "Sousou no Frieren", "name": "Sousou no Frieren", "name_kor": "장송의 프리렌", "type": "anime", "preview1": "https://i.pinimg.com/474x/d8/51/7e/d8517e81e93ba53cedae35b54a772943.jpg" },
 { "id": "SpongeBob", "name": "SpongeBob", "name_kor": "스폰지밥", "type": "anime", "preview1": "https://i.pinimg.com/474x/0f/e6/ee/0fe6eeaff883a54330ab32c5fc559d9f.jpg" },
 { "id": "Tokyo Revengers", "name": "Tokyo Revengers", "name_kor": "도쿄 리벤저스", "type": "anime", "preview1": "https://i.pinimg.com/474x/95/a0/35/95a035d84efc7b3a97d6edbbd6a6d021.jpg" },
-{ "id": "Violet Evergarden", "name": "Violet Evergarden", "name_kor": "바이올렛 에버가든", "type": "anime", "preview1": "https://i.pinimg.com/474x/da/89/07/da890762840a499d52d32105bf2a6b4d.jpg" }
+{ "id": "Violet Evergarden", "name": "Violet Evergarden", "name_kor": "바이올렛 에버가든", "type": "anime", "preview1": "https://i.pinimg.com/474x/da/89/07/da890762840a499d52d32105bf2a6b4d.jpg" },
+
+
+
+{ "id": "Douma", "name": "Douma", "name_kor": "도우마", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/6a/4b/e1/6a4be1b53ab084a3ef7a0d62d20f02d2.jpg" },
+{ "id": "Daki & Gyutaro", "name": "Daki & Gyutaro", "name_kor": "다키 & 규타로", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/93/c9/0d/93c90d17fb3aa4c863a3f96649db434d.jpg" },
+{ "id": "Yoriichi Tsugikuni", "name": "Yoriichi Tsugikuni", "name_kor": "츠기쿠니 요리이치", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/a3/50/a8/a350a857af8f53e0c95422aae9122194.jpg" },
+{ "id": "Aoi Kanzaki", "name": "Aoi Kanzaki", "name_kor": "칸자키 아오이", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/df/5b/41/df5b415451be90f4d7e4f4a9b2ad1444.jpg" },
+{ "id": "Kanae Kocho", "name": "Kanae Kocho", "name_kor": "코쵸우 카나에", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/5d/62/3e/5d623e3cb63e387661b8513c4e6d44c5.jpg" },
+{ "id": "Makomo & Sabito", "name": "Makomo & Sabito", "name_kor": "마코모 & 사비토", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/6f/7d/7f/6f7d7feec749ba653d397d28a42e3a5d.jpg" },
+{ "id": "Gyomei Himejima", "name": "Gyomei Himejima", "name_kor": "히메지마 교메이", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/d9/75/a9/d975a90dd2c3c08c973e8d11cf0ff93b.jpg" },
+{ "id": "Akaza", "name": "Akaza", "name_kor": "아카자", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/2b/81/ac/2b81aca544f9aa2b91284db6203b639d.jpg" },
+{ "id": "Enmu", "name": "Enmu", "name_kor": "엔무", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/92/07/74/920774b7abc9289e559dc4812ad3ac99.jpg" },
+{ "id": "Giyu Tomioka", "name": "Giyu Tomioka", "name_kor": "토미오카 기유", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/b3/5c/61/b35c614783cac8ef7377dc65e33c8f24.jpg" },
+{ "id": "Inosuke Hashibira", "name": "Inosuke Hashibira", "name_kor": "하시비라 이노스케", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/be/d0/63/bed063cec4e24b0d2b9abc933a2c1377.jpg" },
+{ "id": "Kanao Tsuyuri", "name": "Kanao Tsuyuri", "name_kor": "츠유리 카나오", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/25/a9/78/25a9785064ef65ed0b0168f651d911f1.jpg" },
+{ "id": "Kokushibou", "name": "Kokushibou", "name_kor": "코쿠시보", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/d9/8b/05/d98b05763f83b0c28e2b3d3e899ff8bd.jpg" },
+{ "id": "Mitsuri Kanroji", "name": "Mitsuri Kanroji", "name_kor": "칸로지 미츠리", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/0e/ca/24/0eca24e24ffb488fd5a51ae1715c8d96.jpg" },
+{ "id": "Muichiro Tokito", "name": "Muichiro Tokito", "name_kor": "토키토 무이치로", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/5c/5a/9b/5c5a9b31193469f8cbedcb3ab93a2c15.jpg" },
+{ "id": "Nezuko Kamado", "name": "Nezuko Kamado", "name_kor": "카마도 네즈코", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/33/6b/2b/336b2b74b660615868d1e9fc8608e0d4.jpg" },
+{ "id": "Obanai Iguro", "name": "Obanai Iguro", "name_kor": "이구로 오바나이", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/8a/9d/b4/8a9db477f4ce5534945a18fc9048cda8.jpg" },
+{ "id": "Kyojuro Rengoku", "name": "Kyojuro Rengoku", "name_kor": "렌고쿠 쿄쥬로", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/32/af/6d/32af6d4abcf9f3f8e365c07c90ca2422.jpg" },
+{ "id": "Rui", "name": "Rui", "name_kor": "루이", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/b5/2b/23/b52b232857ceeef24209d2110f7bdd83.jpg" },
+{ "id": "Sanemi Shinazugawa", "name": "Sanemi Shinazugawa", "name_kor": "시나즈가와 사네미", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/b4/ad/7a/b4ad7a67720697cebf74ee52212cf58b.jpg" },
+{ "id": "Shinobu Kocho", "name": "Shinobu Kocho", "name_kor": "코쵸우 시노부", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/d4/09/95/d4099563589840ca3c4b30162b13bac4.jpg" },
+{ "id": "Tengen Uzui", "name": "Tengen Uzui", "name_kor": "우즈이 텐겐", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/eb/80/04/eb80047c8ae02a92ff8808f8c00d2084.jpg" },
+{ "id": "Twelve Kizuki", "name": "Twelve Kizuki", "name_kor": "십이귀월", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/86/2c/73/862c73d88481e1a5068ae3a5237c2104.jpg" },
+{ "id": "Zenitsu Agatsuma", "name": "Zenitsu Agatsuma", "name_kor": "아가츠마 젠이츠", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/1a/35/a1/1a35a11422bc3ff994ca772f8632481d.jpg" },
+{ "id": "Tanjiro Kamado", "name": "Tanjiro Kamado", "name_kor": "카마도 탄지로", "type": "Demon Slayer", "preview1": "https://i.pinimg.com/474x/6d/a8/fe/6da8feb8835c7ae81d6ff517cc7c7868.jpg" }
 ]
