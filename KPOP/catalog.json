@@ -1,4 +1,9 @@
 [
+{ "id": "YEONJUN", "name": "YEONJUN", "name_kor": "연준", "type": "solo", "preview1": "https://i.pinimg.com/474x/ca/6a/bb/ca6abbf208a39cbfde3579cdf20b461c.jpg" },
+{ "id": "JENNIE", "name": "JENNIE", "name_kor": "제니", "type": "solo", "preview1": "https://i.pinimg.com/474x/5a/72/50/5a7250e581776d8e0c02dfe85d21ffdb.jpg" },
+{ "id": "JISOO", "name": "JISOO", "name_kor": "지수", "type": "solo", "preview1": "https://i.pinimg.com/474x/cf/c6/27/cfc627d7a200a664a76bffe94e8ab2d0.jpg" },
+{ "id": "LISA", "name": "LISA", "name_kor": "리사", "type": "solo", "preview1": "https://i.pinimg.com/474x/96/b5/21/96b5213c87c6f4928e94b265535cc663.jpg" },
+{ "id": "ROSE", "name": "ROSE", "name_kor": "로제", "type": "solo", "preview1": "https://i.pinimg.com/474x/f7/d6/1c/f7d61ce41d897b0bb75a0883ba7b76c5.jpg" },
 { "id": "BIGBANG", "name": "BIGBANG", "name_kor": "빅뱅", "type": "boy", "preview1": "https://i.pinimg.com/474x/fd/22/df/fd22df479f00e35c07bfda3815d0b5ff.jpg" },
 { "id": "A2O LITE", "name": "A2O LITE", "name_kor": "에이투오 라이트", "type": "girl", "preview1": "https://i.pinimg.com/474x/df/af/f2/dfaff2aa45ef5170d4fce60a8afaf12c.jpg" },
 { "id": "G-DRAGON", "name": "G-DRAGON", "name_kor": "지드래곤", "type": "solo", "preview1": "https://i.pinimg.com/474x/26/03/51/26035179d0331e13f2e36765d9d24777.jpg" },
