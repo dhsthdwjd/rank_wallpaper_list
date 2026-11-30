@@ -1,0 +1,5 @@
+[
+{ "type": "girl", "name": "Girl groups", "name_kor": "걸그룹" },
+{ "type": "boy", "name": "Boy groups", "name_kor": "보이그룹" },
+{ "type": "solo", "name": "Solo", "name_kor": "솔로" }
+]

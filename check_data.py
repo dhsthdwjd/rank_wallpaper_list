@@ -8,7 +8,7 @@
    - 같은 json 안에서 중복된 이미지는 첫 번째만 남기고 지운다.
    - premium이 하나도 없으면 무작위 30%를 true로 바꾼다.
    - 줄 양식을 { "name": ..., "premium": false }, 형태로 맞춘다.
-3. 모든 json의 문법과 catalog, groups의 양식을 검사한다.
+3. 모든 json의 문법과 catalog, groups, types.json의 양식을 검사한다.
 오류가 있으면 종료 코드 1을 돌려준다.
 
 사용: python3 check_data.py [--dry-run]
@@ -233,6 +233,33 @@ def check_folder(folder, dry_run, errors, warnings):
     return changed, len(ids), images, group_changes
 
 
+def check_types(folder, errors, warnings):
+    """types.json: 앱 업데이트 없이 탭 순서·이름을 바꾸거나 새 탭을 더한다. 없어도 된다.
+    type만 적은 항목은 앱에 들어 있는 탭 이름을 쓴다."""
+    path = folder / "types.json"
+    if not path.exists():
+        return
+    data = load(path, errors)
+    if data is None:
+        return
+    where = path.relative_to(ROOT)
+    if not isinstance(data, list):
+        errors.append(f"{where}: 목록([ ... ])이어야 합니다.")
+        return
+    catalog = load(folder / "catalog.json", []) or []
+    used = {entry.get("type") for entry in catalog if isinstance(entry, dict)}
+    seen = set()
+    for index, entry in enumerate(data, 1):
+        if not isinstance(entry, dict) or not nonempty(entry.get("type")):
+            errors.append(f"{where} {index}번째: type 값이 필요합니다.")
+            continue
+        if entry["type"] in seen:
+            errors.append(f"{where} {index}번째: '{entry['type']}' type이 중복됩니다.")
+        seen.add(entry["type"])
+        if entry["type"] not in used:
+            warnings.append(f"{where} {index}번째: catalog에 '{entry['type']}' 항목이 없어 탭이 보이지 않습니다.")
+
+
 def main():
     parser = argparse.ArgumentParser(description="catalog.json을 474x로, 유료 없는 그룹을 30% 유료로 바꾸고 데이터 오류를 검사합니다.")
     parser.add_argument("--dry-run", action="store_true", help="파일을 바꾸지 않고 검사만 합니다.")
@@ -244,6 +271,7 @@ def main():
         errors.append("catalog.json이 있는 폴더를 찾지 못했습니다.")
     for folder in folders:
         changed, groups, images, group_changes = check_folder(folder, args.dry_run, errors, warnings)
+        check_types(folder, errors, warnings)
         action = "변경 예정" if args.dry_run else "변경"
         print(f"{folder.name}: 그룹 {groups}개, 이미지 {images}장, 474x {action} {changed}개")
         for stem, note in group_changes:
